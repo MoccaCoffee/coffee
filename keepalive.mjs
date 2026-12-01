@@ -14,7 +14,7 @@ const log = {
   warn: (...args) => console.warn(`[${new Date().toLocaleTimeString()}] [WARN]`, ...args)
 };
 
-let UserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36";
+let UserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36";
 try {
   const uaData = await fs.readFile("./ua.json", "utf-8");
   const uaList = JSON.parse(uaData);
